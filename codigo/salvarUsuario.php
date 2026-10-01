@@ -22,6 +22,6 @@ mysqli_stmt_execute($comando);
 
 mysqli_stmt_close($comando);
 
-header("Location: listar_postagem.php");
+header("Location: index.php");
 exit();
 ?>
